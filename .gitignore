@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.claude/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+cost-log.jsonl

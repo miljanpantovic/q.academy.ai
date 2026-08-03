@@ -1,0 +1,26 @@
+{
+  "name": "qa-cli",
+  "version": "1.0.0",
+  "description": "Streaming CLI that answers questions about a codebase, with token counting and cost logging",
+  "type": "module",
+  "bin": {
+    "qa-cli": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "openai": "^7.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.5",
+    "typescript": "^7.0.2"
+  }
+}
